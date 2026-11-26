@@ -19,7 +19,7 @@ Same square, same leader speed (3 m/s). One run per setting, except KP 2.5 / τ 
 | 2.5 | 0.3 s | 0.37 m | 1.10 m | ~100 % |
 | 2.5 (repeat) | 0.3 s | 0.36 m | 1.15 m | 99 % |
 | 2.5 | 0.5 s | 0.34 m | 1.13 m | 99 % |
-| **3.5** | **0.3 s** | **0.30 m** | **1.05 m** | **100 %** |
+| **3.5** | **0.3 s** | **0.30 m** | **1.05 m** | **~100 %** |
 
 Compared with the baseline (KP 0.8, no lead), KP 3.5 with lead compensation cuts the RMS error by 55 % and the maximum error by 47 %. The repeated run at KP 2.5 landed within 0.01 m RMS and 0.05 m max of the first, so these improvements are far larger than the run-to-run variation.
 
